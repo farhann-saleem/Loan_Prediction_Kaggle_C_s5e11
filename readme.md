@@ -2,6 +2,7 @@
 
 Predicting the probability that a loan will be paid back for **Kaggle Playground Series — Season 5, Episode 11**.
 Primary metric: **ROC-AUC**. Best single-model CV: ~**0.922** (stable, low overfit).
+My kaggle profile https://www.kaggle.com/chaudaryfarhan/code
 
 ---
 
